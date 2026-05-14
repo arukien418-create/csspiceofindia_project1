@@ -1,0 +1,567 @@
+WEBSITE TEXT CONTENT
+====================
+
+1. SITE META
+------------
+Title: CS Spice of India | Catering & Event Management in Bengaluru
+Description: CS Spice of India delivers premium catering and end-to-end event management in Bengaluru with multi-cuisine menus, decor, entertainment, gifting, and venue support.
+
+2. HEADER / NAVIGATION
+----------------------
+Brand: CS Spice of India
+Subtitle: Catering & Event Management
+Primary Links:
+- Home
+- About
+- Packages
+- Menu
+- Services
+- Contact
+Service Dropdown Groups:
+- Planning & Core
+  * Event Planning & Management
+  * Venue Booking & Setup
+  * Travel & Accommodation
+  * Catering (Veg & Non-Veg Multi Cuisine)
+- Celebration Experience
+  * Decoration & Floral Design
+  * Photography & Videography
+  * Makeup & Styling
+  * Entertainment & Live Music
+  * Dance & Choreography
+  * Mehendi & Sangeet
+- Traditional & Support
+  * Naadaswara & Traditional Music
+  * Pooja Samagri & Purohitaru
+  * Invitations & Printing
+  * Gifting Solutions
+Menu Dropdown Links:
+- Veg Package
+- Non Veg Package
+- Veg Menu
+- Non Veg Menu
+
+3. HOMEPAGE
+-----------
+Hero Section:
+- Kicker: Crafting
+- Title: Unforgettable Moments
+- Script Line: With Flavour & Perfection
+- Body: C S Spice of India is a complete catering & event management company, specializing in creating memorable experiences with delicious food, stunning decor & flawless execution.
+- Buttons: Our Services | Get a Quote
+
+About Section:
+- Kicker: About Us
+- Title: We Create Experiences!
+- Body: At CS Spice of India, we believe every celebration deserves to be perfect. With a passion for exceptional food, elegant styling, and seamless coordination, we deliver memorable events that leave a lasting impression on every guest.
+- Buttons: Services | Contact Us
+- Points:
+  * Experienced & dedicated event team
+  * Customized solutions for every occasion
+  * Quality service with flawless execution
+  * Customer satisfaction is our priority
+
+Cuisines We Offer:
+- South Indian
+- North Indian
+- Mughlai
+- Chinese
+- Italian
+- Mexican
+- Continental
+- Multi Cuisine
+- Tandoori
+- Street Food
+- Arabian
+- Thai
+- Desserts
+- Live Counters
+Note: Veg & Non Veg
+
+Business Highlights:
+- 1000+ Happy Clients
+- 5000+ Events Completed
+- 50+ Expert Chefs
+- Pan India Services
+Quote: You enjoy the celebration, we take care of the rest.
+
+Events We Manage:
+- Weddings
+- Pre Wedding Events
+- Post Wedding Events
+- Naming Ceremony
+- House Warming
+- Birthday Parties
+- Corporate Events
+- Family Gatherings
+
+Services Section Intro:
+- Every core event need, organized into one compact service stack.
+- CTA: Request a quote
+
+Gallery Section:
+- Intro: Food, setup, and celebration moments with a premium dark presentation.
+- Wedding Setup
+- Curated Menus
+- Decor & Florals
+- Entertainment
+- Traditional Ritual Support
+
+Testimonials:
+1. Rashmi & Karthik (Wedding clients, Bengaluru)
+   They handled catering, decor, and guest coordination for our wedding function with calm precision. Everything felt polished and on time.
+2. Aditya Rao (Family celebration host)
+   The service density is what stood out. Food, stage, music, and accommodation support all came together without constant follow-up from our side.
+3. Nisha Menon (Corporate event coordinator)
+   Compact, professional, and responsive. The team helped us shape a corporate dinner that looked premium and ran cleanly from setup to close.
+4. Priya Srinivas (Engagement function host)
+   The decor styling and catering felt perfectly balanced. Guests kept talking about how seamless the entire evening felt from welcome to dinner.
+5. Vikram Shetty (Reception event client)
+   They managed food counters, stage setup, and guest coordination with impressive control. We could actually enjoy the function instead of chasing vendors.
+6. Megha Kulkarni (Birthday celebration organizer)
+   For a family event, the team brought a premium finish without making things feel overdone. The menu, setup, and service all felt thoughtful and guest-friendly.
+7. Harish & Deepa (Wedding reception clients)
+   The buffet setup looked premium, the service team stayed alert throughout, and our guests were especially happy with how smooth the dinner flow was.
+8. Shwetha Prasad (Naming ceremony host)
+   We wanted a traditional function with clean execution, and the team handled food, timing, and guest support with a lot of care.
+9. Rohan Desai (Corporate lunch organizer)
+   The menu was well balanced, the counters stayed organized, and the overall presentation helped the event feel polished without becoming too formal.
+10. Lavanya Shekar (House warming function host)
+   Their coordination made a big difference. From the first call to the final service, everything felt structured, calm, and easy for our family.
+
+Contact Section:
+- Title: Plan the event once. We'll help deliver the rest.
+- Intro: Share the event date, guest count, veg or non-veg preference, and venue area. We will guide you with the right package or custom menu direction quickly.
+- Primary Phone: 8105319860 - Call for direct catering enquiries
+- Alternate Phone: 9845161212 - Best for event coordination follow-up
+- Email: csspiceofindia@gmail.com - Share requirements, menus, and venue details
+- Address: 5/4, 1st Main Road, 3rd Stage, Next to Basaveshwaranagar Police Station, Bengaluru - 560079, Karnataka, India
+- Actions: WhatsApp | Call Us
+
+Contact Form:
+- Kicker: Enquiry Form
+- Title: Send your details and we will guide you faster.
+- Body: Fill this short form and continue directly on WhatsApp with your event details already prepared.
+- Fields: Name | Phone | Service | Package | Guests | Event Date | Venue | Event Details
+- Service Options:
+  * Event Planning & Management
+  * Catering (Veg & Non-Veg Multi Cuisine)
+  * Decoration & Floral Design
+  * Photography & Videography
+  * Makeup & Styling
+  * Entertainment & Live Music
+  * Naadaswara & Traditional Music
+  * Mehendi & Sangeet
+  * Invitations & Printing
+  * Gifting Solutions
+  * Pooja Samagri & Purohitaru
+  * Travel & Accommodation
+  * Venue Booking & Setup
+  * Dance & Choreography
+  * Custom Requirement
+- Package Options:
+  * Basic Package
+  * Premium Package
+  * Luxury Package
+- Button: Book Your Service
+
+Why Choose Us Section:
+- Title: Everything planned with food, guests, and execution in mind.
+- Menus That Fit The Occasion: Wedding meals, family functions, and corporate gatherings planned with the right balance of presentation and service flow.
+- Coordination Without Confusion: One team helping you align food, timing, decor, and event-side execution without unnecessary back-and-forth.
+- Flexible For Custom Events: Choose from ready directions or let us shape a service plan based on your guest count, venue, and celebration style.
+
+4. SERVICES
+-----------
+1. Event Planning & Management
+   Slug: event-planning-management
+   Short: Planning, timelines, vendor coordination, and on-ground supervision for seamless celebrations.
+   Intro: We coordinate event flow from concept to close, shaping timelines, managing vendors, and keeping every moving part aligned so hosts can stay present with their guests.
+   Detail: This service is ideal for weddings, receptions, engagement functions, private celebrations, and curated corporate gatherings that need a clear plan, practical sequencing, and confident on-site coordination.
+   Bullets:
+   - Run sheet planning: Detailed timelines covering setup, rituals, meals, entertainment, and guest movement.
+   - Vendor coordination: A single operating rhythm across decor, food, media, travel, and stage requirements.
+   - On-site supervision: Real-time coordination to keep the event polished, punctual, and responsive.
+   Includes:
+   - Consultation and event scope mapping
+   - Timeline creation and execution support
+   - Venue flow and guest experience planning
+   - Coordination across all booked service categories
+
+2. Catering (Veg & Non-Veg Multi Cuisine)
+   Slug: catering
+   Short: Premium vegetarian and non-vegetarian menus for weddings, family functions, and corporate events.
+   Intro: Our catering service blends scale, flavor, and presentation with menu planning tailored to your audience, service style, and event format.
+   Detail: From breakfast spreads and festive lunches to reception buffets and live counters, we design menus that feel generous, well-paced, and visually refined.
+   Bullets:
+   - Menu curation: South Indian, North Indian, regional specialties, fusion counters, and dessert programs.
+   - Service styles: Buffet, plated service, live counters, family-style service, and event-specific meal planning.
+   - Execution quality: Clean prep standards, presentation consistency, and disciplined service flow.
+   Includes:
+   - Veg and non-veg multi-cuisine options
+   - Live counters and sweets support
+   - Service staff and buffet layout guidance
+   - Custom menu planning based on guest profile
+
+3. Decoration & Floral Design
+   Slug: decoration-floral-design
+   Short: Stage styling, entry concepts, tablescapes, and floral work with a premium event aesthetic.
+   Intro: We create cohesive decor systems that shape the event mood without visual clutter, balancing florals, lighting accents, and ceremony focus areas.
+   Detail: Whether you need a traditional wedding stage, a modern engagement backdrop, or compact floral styling for family functions, the decor remains intentional and photo-ready.
+   Bullets:
+   - Stage and mandap design: Traditional, contemporary, and hybrid styling directions.
+   - Floral detailing: Fresh floral arrangements for entrances, seating, tables, and ceremony zones.
+   - Venue styling: A complete visual layer aligned with your event format and photography plan.
+   Includes:
+   - Theme consultation
+   - Floral and fabric styling
+   - Entry, stage, and dining decor
+   - Coordination with venue and media teams
+
+4. Photography & Videography
+   Slug: photography-videography
+   Short: Event coverage, portraits, ceremony capture, highlight films, and curated storytelling.
+   Intro: We organize media teams that capture both the structure and emotion of your event, from family portraits and rituals to guest interactions and venue atmosphere.
+   Detail: Coverage is planned around the event timeline so important moments are documented cleanly without causing unnecessary interruptions to the flow.
+   Bullets:
+   - Still photography: Portraits, candid moments, rituals, decor, food presentation, and guest coverage.
+   - Videography: Ceremony films, event highlights, and short-form edits for sharing and archives.
+   - Coordination: Aligned with timing, stage moments, and family requirements for better coverage.
+   Includes:
+   - Photo and video crew planning
+   - Event timeline-based shot coverage
+   - Portrait and family capture support
+   - Highlight delivery coordination
+
+5. Makeup & Styling
+   Slug: makeup-styling
+   Short: Bridal, family, and occasion styling support matched to the event mood and photography needs.
+   Intro: Our styling support helps principals and close family look event-ready with hair, makeup, draping, and presentation aligned to the ceremony and visual plan.
+   Detail: The service works especially well for weddings, engagement functions, pre-wedding ceremonies, and hosted celebrations with dedicated photography coverage.
+   Bullets:
+   - Occasion styling: Looks tailored for rituals, receptions, family photos, and stage appearances.
+   - Artist coordination: Scheduling and flow aligned with media, costume, and event timing.
+   - Presentation support: Attention to finishing details that hold up across long event windows.
+   Includes:
+   - Bridal and family styling support
+   - Hair and makeup coordination
+   - Draping and finishing touches
+   - Scheduling around event timeline
+
+6. Entertainment & Live Music
+   Slug: entertainment-live-music
+   Short: Curated performers, live bands, light entertainment, and event mood programming.
+   Intro: We help shape the atmosphere of the celebration with performers and live acts that fit the event scale, guest profile, and overall tone.
+   Detail: From elegant ambient music to higher-energy performances for receptions and sangeet evenings, the entertainment plan stays coordinated with program flow.
+   Bullets:
+   - Artist booking: Singers, bands, instrumentalists, and stage performers based on event needs.
+   - Program planning: Entertainment timed around rituals, dining, and guest engagement windows.
+   - Technical alignment: Support for stage readiness, sound, and transitions.
+   Includes:
+   - Live singer and band coordination
+   - Reception entertainment planning
+   - Event mood programming
+   - Artist scheduling and cue support
+
+7. Naadaswara & Traditional Music
+   Slug: naadaswara-traditional-music
+   Short: Traditional live music for ceremonies, arrivals, rituals, and culturally rooted event moments.
+   Intro: This offering brings ceremonial richness through live traditional music suited to weddings, poojas, and meaningful family functions.
+   Detail: We arrange performers whose timing and placement support rituals respectfully while adding warmth and a distinctive cultural identity to the event.
+   Bullets:
+   - Ceremony alignment: Music cues arranged for entrances, rituals, and auspicious moments.
+   - Traditional atmosphere: A strong cultural layer that complements decor and rituals.
+   - Flow support: Performances timed to enhance the event, not overpower it.
+   Includes:
+   - Naadaswara artist coordination
+   - Traditional ceremony music planning
+   - Entry and ritual cue support
+   - Coordination with purohitaru and family schedule
+
+8. Mehendi & Sangeet
+   Slug: mehendi-sangeet
+   Short: Dedicated pre-wedding setup, decor, music, and coordination for lively celebration formats.
+   Intro: We design mehendi and sangeet events with stronger visual personality, entertainment planning, guest comfort, and pacing that keeps the energy up.
+   Detail: The setup can include lounge seating, themed decor, dance sequencing, catering, and stage management to build a complete pre-wedding experience.
+   Bullets:
+   - Format planning: A coordinated blend of food, performances, decor, and guest interaction.
+   - Pre-wedding styling: Color-led setups, lounge zones, and family-focused celebration flow.
+   - Performance support: Dance, music, and stage moments aligned to the event timeline.
+   Includes:
+   - Mehendi and sangeet event setup
+   - Dance and entertainment coordination
+   - Pre-wedding catering support
+   - Stage and guest flow planning
+
+9. Invitations & Printing
+   Slug: invitations-printing
+   Short: Printed and digital invites, event stationery, signage, and coordinated guest communication materials.
+   Intro: We help shape the event's first impression through invitations and print collateral that match the tone of the celebration.
+   Detail: This includes invitation concepts, print coordination, signage, menu cards, welcome notes, and practical materials guests interact with during the event.
+   Bullets:
+   - Invitation direction: Visual styles that connect to your event identity and guest expectations.
+   - Print collateral: Menus, signage, welcome boards, table identifiers, and supporting materials.
+   - Consistency: A clean thread across invites, decor, and venue presentation.
+   Includes:
+   - Printed and digital invite coordination
+   - Event signage and stationery
+   - Menu and welcome card support
+   - Visual alignment with decor
+
+10. Gifting Solutions
+   Slug: gifting-solutions
+   Short: Guest hampers, return gifts, corporate gifting, and personalized celebration keepsakes.
+   Intro: Our gifting service helps you round out the event with thoughtful hampers and keepsakes that feel aligned to the occasion rather than added at the last minute.
+   Detail: From wedding return gifts to corporate guest kits, we balance utility, packaging, presentation, and scale for a refined final touch.
+   Bullets:
+   - Gift curation: Options tailored to budget, guest profile, and event identity.
+   - Packaging support: Clean presentation for table placement, room drops, or take-home gifting.
+   - Bulk handling: Practical planning for sorting, labeling, and coordinated distribution.
+   Includes:
+   - Return gift planning
+   - Guest hamper coordination
+   - Packaging and presentation support
+   - Distribution planning for event day
+
+11. Pooja Samagri & Purohitaru
+   Slug: pooja-samagri-purohitaru
+   Short: Traditional ritual support with pooja items, priest coordination, and ceremony readiness.
+   Intro: We help families prepare for important rituals with dependable coordination of pooja materials and purohitaru support.
+   Detail: This reduces last-minute ceremony stress by ensuring the required items, timing, and ritual flow are planned with care and cultural sensitivity.
+   Bullets:
+   - Ritual preparation: Pooja samagri lists and ceremony needs gathered in advance.
+   - Priest coordination: Scheduling and communication aligned with family and venue timelines.
+   - Ceremony flow: Traditional requirements supported within the wider event plan.
+   Includes:
+   - Pooja item coordination
+   - Purohitaru scheduling support
+   - Ritual sequence alignment
+   - Traditional event consultation
+
+12. Travel & Accommodation
+   Slug: travel-accommodation
+   Short: Guest movement, room planning, pickup logistics, and stay coordination for outstation attendees.
+   Intro: This service helps simplify the movement and stay experience for families, VIP guests, and outstation attendees during larger celebrations.
+   Detail: We support room planning, pick-up coordination, local transport needs, and practical communication so guests reach the right place at the right time.
+   Bullets:
+   - Guest logistics: Arrival tracking, transfers, and movement planning for key attendees.
+   - Stay coordination: Accommodation booking support and rooming organization.
+   - Event alignment: Travel and stay plans synchronized with ceremony schedules.
+   Includes:
+   - Pickup and drop coordination
+   - Guest stay support
+   - Accommodation planning
+   - Travel timeline alignment with event schedule
+
+13. Venue Booking & Setup
+   Slug: venue-booking-setup
+   Short: Venue selection support, setup planning, floor flow, and guest-ready spatial execution.
+   Intro: We support hosts from venue shortlisting through final setup so the physical space works for rituals, dining, entertainment, and guest comfort.
+   Detail: Layout, access, decor interfaces, service placement, and movement planning are all considered before event day to avoid crowding and confusion.
+   Bullets:
+   - Venue selection support: Shortlisting spaces based on guest count, rituals, and service requirements.
+   - Setup design: Stage, dining, entry, and utility zones arranged for practical flow.
+   - Operational readiness: Venue setup aligned with decor, food, media, and logistics teams.
+   Includes:
+   - Venue shortlisting assistance
+   - Floor and setup planning
+   - Dining and stage layout support
+   - Coordination with venue management
+
+14. Dance & Choreography
+   Slug: dance-choreography
+   Short: Performance planning and choreography for family entries, couple moments, and sangeet showcases.
+   Intro: We coordinate choreography support for wedding celebrations and family events that include performances, special entries, or staged moments.
+   Detail: The focus is on making performances feel confident and event-ready, with rehearsals, sequencing, and stage coordination shaped around the wider program.
+   Bullets:
+   - Performance planning: Entries, family sets, couple performances, and sangeet routines.
+   - Rehearsal support: Structured choreography guidance matched to comfort level and time.
+   - Stage integration: Performances fit cleanly into the event run sheet and technical plan.
+   Includes:
+   - Dance concept and choreography support
+   - Family and couple performance planning
+   - Sangeet stage sequencing
+   - Coordination with music and event team
+
+5. PACKAGE PLANS
+----------------
+1. Basic Package
+   Label: Popular
+   Price: Rs. 25,000 Onwards
+   Description: A practical package for intimate celebrations that need dependable catering support, tasteful decor basics, and smooth event-side coordination without overbuilding the setup.
+   Features:
+   - Catering Services
+   - Basic Decoration
+   - Event Coordination
+   - Perfect for intimate family functions
+   Menu Sections:
+   - Breakfast & Welcome
+     * Idli
+     * Vada
+     * Dosa
+     * Kesari Bath
+     * Filter Coffee / Tea
+   - Veg Main Course
+     * South Indian Meals
+     * North Indian Curry
+     * Rice / Pulav
+     * Roti / Poori
+     * Dal & Sambar
+   - Sweets & Desserts
+     * Gulab Jamun
+     * Payasam
+     * Kesari
+     * Ice Cream Add-on
+   - Service Style
+     * Buffet Layout
+     * Basic Service Staff
+     * Family Function Friendly Setup
+     * Compact Menu Flow
+   Menu Group Highlights:
+   - Basic Veg Highlights: A small, clean vegetarian spread best suited for intimate functions and simple family gatherings.
+     * Welcome & breakfast spread
+     * Main course selection
+     * Veg menu card
+
+2. Premium Package
+   Label: Premium
+   Price: Rs. 75,000 Onwards
+   Description: A more complete event package designed for polished premium celebrations where food, styling, photography, and guest experience all need to feel better coordinated.
+   Features:
+   - Catering Services
+   - Decoration & Styling
+   - Photography
+   - Entertainment
+   - Ideal for stylish premium celebrations
+   Menu Sections:
+   - Starters & Counters
+     * Chaat Counter
+     * Paneer Starters
+     * Soup / Welcome Drink
+     * Live Dosa / Pasta Counter
+   - Premium Veg Spread
+     * North Indian Gravies
+     * South Indian Specials
+     * Jeera Rice / Biryani
+     * Bread Basket
+   - Optional Non-Veg Additions
+     * Chicken Starter
+     * Mutton Curry
+     * Fish Fry
+     * Chicken Biryani
+   - Desserts & Beverage
+     * Sweets Counter
+     * Ice Cream
+     * Fruit Custard
+     * Juice / Mocktail Station
+   Menu Group Highlights:
+   - Premium Veg Highlights: A richer vegetarian menu direction with more variety, live counters, and polished presentation.
+     * Premium veg buffet
+     * Curated veg package
+     * Veg menu card
+   - Premium Non-Veg Highlights: Focused non-veg additions that sit well alongside premium veg service for mixed guest groups.
+     * Non-veg menu card
+     * Signature non-veg options
+
+3. Luxury Package
+   Label: Signature
+   Price: Rs. 1,50,000 Onwards
+   Description: A signature end-to-end package for grand celebrations, combining planning, premium catering, media coverage, live counters, and guest logistics into one elevated event experience.
+   Features:
+   - Full Event Planning
+   - Multi-cuisine Catering
+   - Photography & Videography
+   - Live Counters
+   - Travel & Accommodation
+   - Designed for grand wedding experiences
+   Menu Sections:
+   - Welcome & Signature Counters
+     * Mocktail Bar
+     * Chaat Counter
+     * Live Tandoor
+     * Live Dosa / Italian Counter
+     * Dessert Studio
+   - Grand Veg Selection
+     * South Indian Feast
+     * North Indian Premium Gravies
+     * Pulao / Fried Rice
+     * Roti / Naan Variety
+     * Curated Salads
+   - Signature Non-Veg Spread
+     * Chicken Starters
+     * Mutton Specialty
+     * Fish / Grill Counter
+     * Signature Biryani
+     * Chef Specials
+   - Desserts & Finale
+     * Traditional Sweets
+     * Continental Desserts
+     * Ice Cream Counter
+     * Fruit Bar
+     * Late Night Beverage Service
+   Menu Group Highlights:
+   - Luxury Veg Highlights: Grand-format vegetarian service with broader selection, stronger presentation, and event-ready scale.
+     * Luxury veg buffet
+     * Premium service plating
+     * Veg menu card
+   - Luxury Non-Veg Highlights: The strongest non-veg options for larger celebrations, receptions, and full-scale premium dining.
+     * Luxury non-veg buffet
+     * Signature non-veg package
+     * Non-veg menu card
+
+6. MENU / COLLECTION PAGES
+--------------------------
+1. Veg Package (Package)
+   Short: Complete vegetarian event catering packages designed for weddings, family functions, and corporate gatherings.
+   Intro: Our veg package combines menu planning, buffet structuring, live counters, and guest-friendly service flow into one coordinated vegetarian experience.
+   Detail: It works well for hosts who want a polished package instead of building every food element separately, while still keeping the menu flexible around guest count, timing, and event format.
+   Highlights:
+   - Breakfast, lunch, high-tea, and dinner combinations
+   - South Indian, North Indian, and festive specialities
+   - Service layout guidance for smooth guest movement
+
+2. Non Veg Package (Package)
+   Short: Curated non-vegetarian catering packages with balanced menu planning, presentation, and event-ready execution.
+   Intro: Our non veg package is built for celebrations that need variety, generous portions, and a structured food experience without losing visual polish.
+   Detail: Menus can be adapted for wedding events, receptions, private functions, and business gatherings with a practical mix of signature mains, sides, starters, and desserts.
+   Highlights:
+   - Signature biryani, starters, curries, and grills
+   - Balanced menu plans for mixed guest groups
+   - Buffet setup and service rhythm aligned to event timings
+
+3. Veg Menu (Menu Item)
+   Short: Vegetarian menu selections with regional favorites, live counters, sweets, and guest-friendly meal pacing.
+   Intro: Our veg menu page gives hosts a quick way to explore the kinds of vegetarian dishes, formats, and service combinations we commonly plan.
+   Detail: You can use this as a starting point for weddings, poojas, engagement functions, family celebrations, or corporate events that need a generous vegetarian spread.
+   Highlights:
+   - South Indian breakfast and traditional meal spreads
+   - North Indian mains, breads, chaats, and live counters
+   - Desserts, sweets, and curated add-ons
+
+4. Non Veg Menu (Menu Item)
+   Short: Non-vegetarian menu selections with starters, mains, rice dishes, grills, and balanced event buffet planning.
+   Intro: Our non veg menu page highlights the type of signature non-vegetarian options we can structure for larger celebrations and hosted gatherings.
+   Detail: It is intended for clients comparing menu direction before finalizing a package, guest count, or event-specific service style.
+   Highlights:
+   - Starters, curries, biryani, and regional mains
+   - Buffet and plated combinations for different event formats
+   - Custom balancing for mixed veg and non-veg audiences
+
+7. FOOTER
+---------
+About Text: With years of experience in catering and event management, CS Spice of India creates memorable celebrations with curated menus, dependable coordination, and guest-focused service across Bengaluru.
+Quick Links:
+- Home
+- About
+- Packages
+- Gallery
+- Contact Us
+Address / Contact Lines:
+- 5/4, 1st Main Road, 3rd Stage,
+- Next to Basaveshwaranagar Police Station,
+- Bengaluru - 560079, Karnataka, India
+- Number: +91 8105319860
+- Number: +91 9845161212
+- Email: csspiceofindia@gmail.com
+Footer Credit: ? 2026 All Rights Reserved CS Spice of India
+Floating Actions: Chat on WhatsApp | Call us
